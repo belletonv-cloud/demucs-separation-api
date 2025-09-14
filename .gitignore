@@ -1,0 +1,40 @@
+# Environnements virtuels
+spleeter39-env/
+spleeter-env/
+venv/
+.env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+*.bak
+
+# Sorties et données
+downloads/
+separated/
+*.wav
+*.mp3
+*.ogg
+*.zip
+
+# Binaires et dépendances
+*.dll
+*.lib
+*.so
+*.dylib
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Godot
+GodotDrumTrainer/.import/
+GodotDrumTrainer/*.tmp
+GodotDrumTrainer/*.import
+
+# Autres
+.vscode/
