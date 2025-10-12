@@ -40,3 +40,6 @@ GodotDrumTrainer/.godot/**
 
 # Autres
 .vscode/
+# Exceptions pour samples par défaut
+!default_samples/*.wav
+
