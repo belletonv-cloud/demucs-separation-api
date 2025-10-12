@@ -13,7 +13,7 @@ __pycache__/
 *.tmp
 *.bak
 
-# Sorties et donnÃ©es
+# Sorties et données
 downloads/
 separated/
 *.wav
@@ -21,13 +21,13 @@ separated/
 *.ogg
 *.zip
 
-# Binaires et dÃ©pendances
+# Binaires et dépendances
 *.dll
 *.lib
 *.so
 *.dylib
 
-# Fichiers systÃ¨me
+# Fichiers système
 .DS_Store
 Thumbs.db
 
@@ -35,6 +35,8 @@ Thumbs.db
 GodotDrumTrainer/.import/
 GodotDrumTrainer/*.tmp
 GodotDrumTrainer/*.import
+GodotDrumTrainer/.godot/
+GodotDrumTrainer/.godot/**
 
 # Autres
 .vscode/

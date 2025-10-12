@@ -2,3 +2,5 @@ flask
 demucs
 yt-dlp
 soundfile
+mido
+robotframework>=6.1.1
