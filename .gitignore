@@ -13,7 +13,7 @@ __pycache__/
 *.tmp
 *.bak
 
-# Sorties et données
+# Sorties et donnï¿½es
 downloads/
 separated/
 *.wav
@@ -21,13 +21,13 @@ separated/
 *.ogg
 *.zip
 
-# Binaires et dépendances
+# Binaires et dï¿½pendances
 *.dll
 *.lib
 *.so
 *.dylib
 
-# Fichiers système
+# Fichiers systï¿½me
 .DS_Store
 Thumbs.db
 
@@ -40,6 +40,23 @@ GodotDrumTrainer/.godot/**
 
 # Autres
 .vscode/
-# Exceptions pour samples par défaut
+# Exceptions pour samples par dï¿½faut
 !default_samples/*.wav
+
+
+
+# Additional ignores to avoid committing virtualenvs, site-packages and large model files
+demucs-venv/
+drumsep-compat-env/
+compat-env/
+venv/
+Env/Lib/site-packages/
+Lib/site-packages/
+model/
+*.th
+*.pt
+*.pth
+resultats_*/
+resultats*/
+drumsep/
 
